@@ -1,0 +1,421 @@
+body {
+  background-color: #140005;
+  color: white;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+a:hover {
+  font-size: 1.02rem;
+  color: #BBC4C2;
+  text-shadow: 0px 0px 5px white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 60px;
+  background: linear-gradient(#464033, #140005 165%);
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li {
+  list-style: none;
+  margin: 0 23px;
+}
+
+.left {
+  font-size: 1.5rem;
+}
+
+.first {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 40px 0;
+}
+
+.leftsec {
+  /* background-color: aquamarine; */
+  font-size: 3rem;
+  width: 40%;
+  /* margin:70px 0; */
+}
+
+.button {
+  display: flex;
+  justify-content: start;
+  margin-left: 8%;
+  margin-top: 15px;
+}
+
+.button .git {
+  margin-left: 30px;
+}
+
+.btn {
+  /* display: inline;
+  justify-content: center; */
+  /* align-items: center; */
+  /* margin-right: 5px; */
+  padding: 8px;
+  background-color: #464033;
+  border: 2px solid darkolivegreen;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  transition-duration: 0.3s;
+}
+
+.btn:hover {
+  background-color: #BBC4C2;
+  box-shadow: 0px 0px 10px gray;
+}
+
+.btn:active {
+  background-color: white;
+}
+
+.rightsec {
+  width: 30%;
+}
+
+.rightsec img {
+  transition-duration: 1s;
+  width: 70%;
+  margin: 50px 0 0 50px;
+  border: border-box;
+  border-radius: 50%;
+}
+
+/* .profile:hover {
+  border-radius: 50%;
+  height: 190px;
+  width: 190px;
+} */
+
+.name {
+  color: darkolivegreen;
+  /* text-shadow: 0px 0px 2px white; */
+}
+
+#element {
+  color: darkolivegreen;
+  font-size: 2.8rem;
+}
+
+.second {
+  max-width: 80vw;
+  margin: auto;
+  height: 80vh;
+  /* margin-top:20px; */
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background-color: #464033;
+  margin: 40px 80px;
+}
+
+.text {
+  font-size: 0.8rem;
+  color: rgb(78, 41, 41);
+}
+
+.second h1 {
+  font-size: 1.8rem;
+}
+
+.second .box {
+  background: white;
+  width: 80vw;
+  height: 2px;
+  margin: 75px 0;
+  display: flex;
+  justify-content: space-between;
+  /* background-color: white; */
+  /* display: flex; */
+  /* justify-content: center; */
+  /* align-items: flex-start; */
+  /* width: 80vw; */
+  /* height: 2.8px; */
+  /* padding: 20px; */
+  /* margin: 85px auto; */
+  /* border:1px solid #ccc; */
+  /* border-radius: 8px; */
+  /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); */
+}
+
+/* .box .line {
+  height: 70px;
+  width: 2px;
+  background-color: white;
+  position: relative;
+  left: -140px;
+  } */
+
+.second .vrbox {
+  height: 70px;
+  width: 1px;
+  background-color: white;
+  margin: 0 100px;
+  /* display: flex; */
+  /* height:70px; */
+  /* width:1px; */
+  /* justify-content: center; */
+  /* align-items: center; */
+  /* max-width: 400px; */
+}
+
+.image-top {
+  width: 50px;
+  height: 55px;
+  margin-bottom: 10px;
+  position: relative;
+  top: -57px;
+  left: -22px;
+}
+
+.vrtext {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: darkolivegreen;
+  width: 85px;
+  position: relative;
+  left: -40px;
+  top: 10px;
+  text-align: center;
+}
+
+.vrdesc {
+  font-size: 0.9rem;
+  color: #4e2929;
+  line-height: 1.4;
+  position: relative;
+  width: 200px;
+  top: 10px;
+  left: -90px;
+  text-align: center;
+}
+
+footer {
+  background-color: #464033;
+  height: 220px;
+}
+
+.footer {
+  display: flex;
+  padding: 23px 50px;
+  font-size: large;
+  justify-content: space-evenly;
+}
+
+.footer .ul {
+  list-style: none;
+}
+
+footer .first-ft {
+  /* display: flex; */
+  /* justify-content: center; */
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.3);
+  padding: 10px 0 10px 20%;
+  font-size: larger;
+}
+
+footer .contact {
+  height: 32px;
+  color: black;
+  /* width: 363px; */
+  background-color: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  padding-top: 5px;
+}
+
+.contact .profile {
+  height: 10px;
+  width: 10px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin: 0 15px;
+}
+
+footer .last {
+  text-align: center;
+  background-color: rgb(0, 0, 0);
+  font-size: small;
+}
+
+
+/* mobile view */
+
+
+@media (min-width: 150px) and (max-width: 720px) {
+  nav {
+    flex-direction: column;
+    align-items: start;
+    width: 100%;
+    height: 70px;
+    padding: 10px 0;
+  }
+
+  nav .left {
+    padding-left: 15px;
+  }
+
+  .right {
+    width: 100%;
+  }
+
+  
+  nav ul {
+    flex-direction: inline-block;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: gray;
+    margin-top: 14px;
+  }
+
+  nav ul li {
+    margin: 10px 10px;
+  }
+
+  .first {
+    flex-direction: flex;
+    text-align: start;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .leftsec {
+    width: 65%;
+  }
+  
+  .rightsec {
+    /* margin-left: 50px; */
+    width: 35%;
+  }
+  
+  .rightsec img {
+    transition-duration: 1s;
+    width: 100%;
+    height: 80%;
+    margin: 20px 0 0 0;
+    border: border-block;
+    border-radius: 50%;
+  }
+
+  .button {
+    display: flex;
+    justify-content: start;
+    margin-left: 5%;
+    margin-top: 10%;
+  }
+
+  .button .git {
+    margin-left: 10px;
+  }
+
+  .btn {
+    font-size: 8px;
+  }
+
+  hr {
+    border: 0;
+    height: 1px;
+    background-color: #464033;
+    margin: 40px 22px;
+  }
+
+  .second {
+    max-width: auto;
+    margin: auto;
+    height: auto;
+  }
+
+  .second .box {
+    background: white;
+    width: 2px;
+    height: 210vw;
+    margin: 45px 40px;
+    display: grid;
+    justify-content: space-evenly;
+  }
+
+  .second .vrbox {
+    height: 1px;
+    width: 70px;
+    background-color: white;
+    margin: 71px 1px;
+    display: flow;
+  }
+
+  .image-top {
+    /* width: 50px; */
+    /* height: 55px; */
+    /* margin-bottom: 10px; */
+    /* position: relative; */
+    top: -32px;
+    left: -58px;
+  }
+
+  .vrtext {
+    /* font-size: 1.1rem; */
+    /* font-weight: bold; */
+    /* margin-bottom: 10px; */
+    /* color: darkolivegreen; */
+    /* width: 85px; */
+    /* position: relative; */
+    left: 85px;
+    top: -89px;
+    /* text-align: center; */
+  }
+
+  .vrdesc {
+    top: -90px;
+    left: 110px;
+  }
+
+  .leftsec {
+    font-size: 2rem;
+  }
+
+  #element {
+    font-size: 1.8rem;
+  }
+
+  footer {
+    width: 100%;
+  }
+
+  .footer {
+    padding: 25px 0px;
+  }
+
+  footer .first-ft {
+    padding: 10px 0 10px 50px;
+
+  }
+
+}
